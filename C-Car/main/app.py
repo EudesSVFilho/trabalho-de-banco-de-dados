@@ -5,9 +5,15 @@ from flask import Flask, abort, render_template, request
 
 from dados import CARROS, SERVICOS
 
+from models import db 
+
 BASE_DIR = Path(__file__).resolve().parent
 
 app = Flask(__name__)
+
+# Diz qual é o arquivo do banco e liga o db do models.py a este app
+app.config["SQLALCHEMY_DATABASE_URI"] = f"sqlite:///{BASE_DIR / 'db.sqlite3'}"
+db.init_app(app)
 
 
 @app.context_processor
@@ -21,7 +27,7 @@ def dados_de_todas_as_paginas():
     return {"creditos": creditos}
 
 
-@app.route("/")
+@app.route("/") #home page
 def home():
     return render_template("home.html", carros=CARROS, servicos=SERVICOS)
 

@@ -67,6 +67,11 @@ CREATE TABLE Carro (
     qtd_de_donos INTEGER      NOT NULL DEFAULT 0,
     preco       DECIMAL(12,2) NOT NULL,
     id_status   INTEGER       NOT NULL,
+    -- usadas pelo site para montar o card e a página do carro
+    categoria         VARCHAR(30)  NOT NULL,         -- Esportivo, Sedã, SUV
+    imagem            VARCHAR(200) NOT NULL,         -- caminho da foto dentro de static/
+    texto_alternativo VARCHAR(200) NOT NULL,         -- descrição da foto para leitores de tela
+    slug              VARCHAR(100) NOT NULL UNIQUE,  -- nome do carro na URL
     FOREIGN KEY (id_status) REFERENCES Status_Carro(id)
 );
 
