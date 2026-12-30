@@ -12,7 +12,7 @@ Repositório do grupo para organizar os trabalhos e as atividades semanais da di
 | Nome                       | Matrícula    |
 |----------------------------|--------------|
 | João Dias Stilben Teixeira | 202410068111 |
-| Eudes Vieira               | _a preencher_ |
+| Eudes Vieira               | 202110064511 |
 | Ítalo                      | _a preencher_ |
 | Geliel Galhardo            | _a preencher_ |
 
