@@ -28,7 +28,12 @@ Cada semana da disciplina tem a sua própria pasta, numerada com dois dígitos:
 ```
 trabalho-de-banco-de-dados/
 ├── semana-00/
-├── C-Car/ 
+├── semana-01/
+├── semana-02/
+├── semana-03/
+├── semana-04/
+└── C-Car/
+```
 
 - Tudo o que for de uma semana (scripts `.sql`, diagramas, slides, código, anotações) fica dentro da pasta daquela semana.
 - Cada pasta tem um `README.md` descrevendo o que foi pedido e o que foi entregue.
